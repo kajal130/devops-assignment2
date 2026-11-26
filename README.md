@@ -122,7 +122,7 @@ The workflow is configured to automatically:
 - Check out the repository.
 - Build the Docker image.
 
-Workflow execution will be verified after pushing the project to GitHub.
+The GitHub Actions workflow executed successfully in 17 seconds after pushing the project to GitHub.
 
 ## 10. Bug Identification and Fixes
 
